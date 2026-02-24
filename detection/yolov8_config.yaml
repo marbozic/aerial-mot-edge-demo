@@ -1,0 +1,9 @@
+# Placeholder for detector training config notes (kept minimal for demo repo)
+imgsz: 960
+epochs: 50
+batch: 16
+augment:
+  motion_blur: true
+  hsv: true
+  random_affine: true
+small_object_bias: true

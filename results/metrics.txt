@@ -1,0 +1,5 @@
+Detection mAP@0.5: (fill)
+IDF1: (fill)
+HOTA: (fill)
+ID switches: (fill)
+FPS: (fill)

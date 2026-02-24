@@ -1,0 +1,8 @@
+numpy>=1.24
+opencv-python>=4.8
+pyyaml>=6.0
+tqdm>=4.66
+motmetrics>=1.4.0
+
+# Optional (only needed if you run YOLO detector):
+ultralytics>=8.2.0

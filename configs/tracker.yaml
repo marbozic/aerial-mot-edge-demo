@@ -1,0 +1,6 @@
+# ByteTrack-inspired config (lightweight)
+high_thresh: 0.6
+low_thresh: 0.2
+match_iou_thresh: 0.35
+max_lost: 30
+min_hits: 3
